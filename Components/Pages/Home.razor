@@ -1,0 +1,87 @@
+﻿@page "/"
+
+<PageTitle>Home</PageTitle>
+
+<style>
+@@keyframes scrollText {
+    0% { transform: translateX(-100%); }
+    100% { transform: translateX(100%); }
+}
+
+@@keyframes scrollTextReverse {
+    0% { transform: translateX(100%); }
+    100% { transform: translateX(-100%); }
+}
+
+/* TOP MARQUEE */
+.marquee {
+    position: absolute;
+    top: 5px;
+    left: 0;
+    width: 100%;
+    overflow: hidden;
+    background-color: white;
+    padding: 6px 0;
+    z-index: 10;
+}
+
+.marquee p {
+    display: inline-block;
+    white-space: nowrap;
+    color: black;
+    font-size: 12px;
+    margin: 0;
+    animation: scrollText 70s linear infinite;
+}
+
+
+.marquee-bottom {
+    position: absolute;
+    bottom: 15px;
+    left: 0;
+    width: 100%;
+    overflow: hidden;
+    background-color: white;
+    padding: 6px 0;
+    z-index: 10;
+    display: flex;
+    align-items: center;
+}
+
+.marquee-bottom p {
+    display: inline-block;
+    white-space: nowrap;
+    color: black;
+    font-size: 12px;
+    margin: 0;
+    line-height: 18px;
+    animation: scrollTextReverse 70s linear infinite;
+}
+
+
+.page-container {
+    position: relative;
+    width: 100vw;
+    height: 100vh;
+    overflow: hidden;
+    background-image: url('/Photos/bg1.png');
+    background-size: contain;
+    background-position: center;
+}
+</style>
+
+<div class="page-container">
+
+    <div class="marquee">
+        <p>
+            ☆ Welcome to my portfolio ☆ Fear Manatad ☆ BSIT Student ☆ Creative Developer ☆ You can contact me at Facebook: Fear Manatad ☆ Gmail: jomafier1@gmail.com ☆
+        </p>
+    </div>
+
+    <div class="marquee-bottom">
+        <p>
+            ☆ Thank you for visiting ☆ Feel free to explore my works ☆ Fear Manatad Portfolio ☆ FB: Fear Manatad ☆ Gmail: jomafier1@gmail.com ☆
+        </p>
+    </div>
+
+</div>

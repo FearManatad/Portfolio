@@ -1,0 +1,114 @@
+﻿@page "/counter"
+
+<PageTitle>Skills</PageTitle>
+
+<style>
+@@keyframes scrollText {
+    0% { transform: translateX(-100%); }
+    100% { transform: translateX(100%); }
+}
+
+@@keyframes scrollTextReverse {
+    0% { transform: translateX(100%); }
+    100% { transform: translateX(-100%); }
+}
+
+@@keyframes fade {
+    0% { opacity: 0; }
+    10% { opacity: 1; }
+    30% { opacity: 1; }
+    40% { opacity: 0; }
+    100% { opacity: 0; }
+}
+
+.counter-bg {
+    position: relative;
+    min-height: 100vh;
+    background-image: url('/Photos/Skills%20and%20Works.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    overflow: hidden;
+}
+
+.marquee {
+    position: absolute;
+    top: 5px;
+    left: 0;
+    width: 100%;
+    overflow: hidden;
+    background-color: white;
+    padding: 5px 0;
+    z-index: 10;
+}
+
+.marquee p {
+    display: inline-block;
+    white-space: nowrap;
+    color: black;
+    font-size: 12px;
+    margin: 0;
+    animation: scrollText 70s linear infinite;
+}
+
+.marquee-bottom {
+    position: absolute;
+    bottom: 15px;
+    left: 0;
+    width: 100%;
+    overflow: hidden;
+    background-color: white;
+    padding: 5px 0;
+    z-index: 10;
+}
+
+.marquee-bottom p {
+    display: inline-block;
+    white-space: nowrap;
+    color: black;
+    font-size: 12px;
+    margin: 0;
+    animation: scrollTextReverse 70s linear infinite;
+}
+
+.slideshow {
+    position: absolute;
+    right: 220px;
+    top: 15%;
+    width: 380px;
+}
+
+.slideshow img {
+    position: absolute;
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+    border-radius: 10px;
+    opacity: 0;
+    animation: fade 15s infinite;
+}
+</style>
+
+<div class="counter-bg">
+
+    <div class="marquee">
+        <p>
+            ☆ Skills & Works ☆ Fear Manatad ☆ jomafier1@gmail.com ☆ Skills & Works ☆ Fear Manatad ☆ jomafier1@gmail.com ☆ Skills & Works ☆ Fear Manatad ☆ jomafier1@gmail.com ☆
+        </p>
+    </div>
+
+    <div class="marquee-bottom">
+        <p>
+            ☆ Thank you for visiting ☆ ☆ Skills & Works ☆ Fear Manatad ☆ jomafier1@gmail.com ☆ Thank you for visiting ☆ ☆ Skills & Works ☆ Fear Manatad ☆ jomafier1@gmail.com ☆
+        </p>
+    </div>
+
+    <div class="slideshow">
+        <img src="/Photos/1.png" style="animation-delay: 0s;" />
+        <img src="/Photos/2.png" style="animation-delay: 3s;" />
+        <img src="/Photos/3.png" style="animation-delay: 6s;" />
+        <img src="/Photos/4.png" style="animation-delay: 9s;" />
+        <img src="/Photos/5.png" style="animation-delay: 12s;" />
+    </div>
+
+</div>

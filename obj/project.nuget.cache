@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "KtFtmMB/5dU=",
+  "success": true,
+  "projectFilePath": "D:\\Portfolio Fear\\fear\\fear.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\acer\\.nuget\\packages\\microsoft.aspnetcore.app.internal.assets\\10.0.3\\microsoft.aspnetcore.app.internal.assets.10.0.3.nupkg.sha512"
+  ],
+  "logs": []
+}

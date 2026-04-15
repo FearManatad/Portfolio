@@ -1,0 +1,27 @@
+.nav-scrollable[b-7ghfbayf4t] {
+    background-color: black !important;
+    width: 180px;
+    height: 100vh;
+}
+
+.nav-item[b-7ghfbayf4t] {
+    padding: 0.5rem 0;
+}
+
+.nav-link[b-7ghfbayf4t] {
+    display: flex;
+    align-items: center;
+    height: 3rem;
+    padding-left: 10px;
+    color: white;
+    text-decoration: none;
+}
+
+.nav-link:hover[b-7ghfbayf4t] {
+    background-color: rgba(255,255,255,0.08);
+}
+
+.nav-link.active[b-7ghfbayf4t] {
+    background-color: rgba(255,255,255,0.15);
+    color: white;
+}

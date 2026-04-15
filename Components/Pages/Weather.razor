@@ -1,0 +1,114 @@
+﻿@page "/weather"
+
+<style>
+
+
+@@keyframes fade {
+    0% { opacity: 0; }
+    100% { opacity: 1; }
+}
+
+@@keyframes scrollLeftToRight {
+    0% { transform: translateX(-100%); }
+    100% { transform: translateX(100%); }
+}
+
+@@keyframes scrollRightToLeft {
+    0% { transform: translateX(100%); }
+    100% { transform: translateX(-100%); }
+}
+
+.page-container {
+    position: relative;
+    width: 100vw;
+    height: 100vh;
+    overflow: hidden;
+    background: white;
+}
+
+
+.slideshow {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 1100px;
+    height: 750px;
+}
+
+.slideshow img {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    border-radius: 15px;
+
+    opacity: 0;
+    animation: slideShow 30s infinite;
+}
+
+
+@@keyframes slideShow {
+    0%   { opacity: 0; }
+    5%   { opacity: 1; }
+    15%  { opacity: 1; }
+    20%  { opacity: 0; }
+    100% { opacity: 0; }
+}
+
+.marquee {
+    position: absolute;
+    top: 5px;
+    left: 0;
+    width: 100%;
+    overflow: hidden;
+    z-index: 5;
+}
+
+.marquee p {
+    white-space: nowrap;
+    font-size: 12px;
+    animation: scrollLeftToRight 25s linear infinite;
+}
+
+.marquee-bottom {
+    position: absolute;
+    bottom: 15px;
+    left: 0;
+    width: 100%;
+    overflow: hidden;
+    z-index: 5;
+}
+
+.marquee-bottom p {
+    white-space: nowrap;
+    font-size: 12px;
+    animation: scrollRightToLeft 25s linear infinite;
+}
+</style>
+
+<div class="page-container">
+
+    <div class="marquee">
+        <p>
+            ☆ Welcome to my portfolio ☆ FB: Fear Manatad ☆ Gmail: jomafier1@gmail.com ☆ Creative Developer ☆ BSIT Student ☆ Welcome to my portfolio ☆ FB: Fear Manatad ☆ Gmail: jomafier1@gmail.com ☆ Creative Developer ☆ BSIT Student ☆
+        </p>
+    </div>
+
+
+    <div class="marquee-bottom">
+        <p>
+            ☆ Thank you for visiting ☆ Explore my works ☆ Fear Manatad Portfolio ☆ FB: Fear Manatad ☆ Gmail: jomafier1@gmail.com ☆
+        </p>
+    </div>
+
+  <div class="slideshow">
+    <img src="/Photos/c1.png" style="animation-delay: 0s;" />
+    <img src="/Photos/c2.png" style="animation-delay: 5s;" />
+    <img src="/Photos/c3.png" style="animation-delay: 10s;" />
+    <img src="/Photos/c4.png" style="animation-delay: 15s;" />
+    <img src="/Photos/c5.png" style="animation-delay: 20s;" />
+    <img src="/Photos/c6.png" style="animation-delay: 25s;" />
+  </div>
+
+</div>
